@@ -125,11 +125,6 @@ function keyPressed() {
   } else if (key == "2") {
     myBrush = "square";
   }
-window.addEventListener("keydown", function(e) {
-  if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].indexOf(e.code) > -1) {
-    e.preventDefault();
-  }
-}, false);
 }
 
 
