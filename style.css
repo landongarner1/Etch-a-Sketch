@@ -1,0 +1,18 @@
+body {
+  background-color: #5c4033; 
+  color: #f5ebe0;            
+  font-family: Arial, sans-serif;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+canvas {
+  max-width: 100%;
+  height: auto
+  display:block;
+}
+
+a {
+  color: #ffd166;
+}
